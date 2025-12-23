@@ -1,0 +1,22 @@
+{
+  "name": "shabbir-ahmed-portfolio",
+  "version": "1.0.0",
+  "description": "Premium portfolio website for Shabbir Ahmed - Software Engineer & Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "software-engineer",
+    "personal-website"
+  ],
+  "author": "Shabbir Ahmed",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
